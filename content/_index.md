@@ -182,6 +182,17 @@ P≠NP라면, 최적값의 **일정 배수 안에 드는 토크나이저**를 �
 
 <aside class="ai-home-aside">
   <section class="ai-week-block">
+    <p class="ai-eyebrow">THIS WEEK</p>
+    <ul class="ai-pick-mini-list">
+      <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261201/">
+    <span class="ai-pick-date">2026-12-01</span>
+    <span class="ai-pick-title-mini">How Canva Competes in the AI Era: Models, Evals &amp; MCP</span>
+  </a>
+</li>
+    </ul>
+  </section>
+  <section class="ai-week-block">
     <p class="ai-eyebrow">LAST WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
