@@ -185,6 +185,12 @@ P≠NP라면, 최적값의 **일정 배수 안에 드는 토크나이저**를 �
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261203/">
+    <span class="ai-pick-date">2026-12-03</span>
+    <span class="ai-pick-title-mini">OpenAI Agents SDK v1.0.0-alpha.3 — Codex CLI와 같은 에이전트 루프를 Py…</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261202/">
     <span class="ai-pick-date">2026-12-02</span>
     <span class="ai-pick-title-mini">Besydr — 코딩 에이전트를 옆에서 지켜보는 자기학습 감독자</span>
