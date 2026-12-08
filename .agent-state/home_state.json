@@ -38,6 +38,17 @@
   },
   "daily_picks": [
     {
+      "date_str": "20261209",
+      "display_date": "2026-12-09",
+      "title": "Hermes Agent v1.0.0 — The Olympus Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "summary": "NousResearch의 오픈소스 에이전트 하네스가 1.0을 정식 출시했습니다. 출시 당일 rc.1부터 rc.3까지 연달아 나왔고, 릴리스 노트에는 일부 테스트를 면제(waived)하고 Gemini 제공자를 google 플러그인으로 옮긴 내용이 있습니다. 모델 제공자를 코어가 아닌 플러그인으로 분리하는 방향이라 agent loop와 Claude Code plugin 같은 확장 구조를 설계할 때 바로 참고할 수 있고, Reddit 요약도 이번 주 첫 번째 흐름으로 꼽았습니다.",
+      "knowledge_url": "/knowledge/20261209/",
+      "categories": [
+        "에이전트 오케스트레이션"
+      ]
+    },
+    {
       "date_str": "20261208",
       "display_date": "2026-12-08",
       "title": "The Case for AI Systems Engineering",
@@ -256,21 +267,10 @@
       "categories": [
         "응용 사례"
       ]
-    },
-    {
-      "date_str": "20261113",
-      "display_date": "2026-11-13",
-      "title": "Gemini Decisions API",
-      "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-      "summary": "Google이 Jev와 OpenAI에 이어 decision model 시장에 들어왔고, Latent Space가 이날을 'D-Day(Decision Models Day)'라고 부를 만큼 이번 주 가장 큰 화제입니다. Simon Willison에 따르면 이 API는 Jev와 같은 세 가지 질문 유형을 지원할 만큼 구조가 거의 같아서, 이 분야의 API 형태가 사실상 표준으로 굳어가고 있습니다. 에이전트가 '진행할지 멈출지'를 빠르고 싸게 판단하는 계층이라서 agent loop의 HITL 분기를 정면으로 건드립니다.",
-      "knowledge_url": "/knowledge/20261113/",
-      "categories": [
-        "모델 & 연구"
-      ]
     }
   ],
   "x_trends": {
-    "date_str": "20261208",
+    "date_str": "20261209",
     "items": []
   }
 }

@@ -185,6 +185,12 @@ Latent Space는 alphaXiv와 함께 올해의 키워드로 **재귀적 에이전�
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261209/">
+    <span class="ai-pick-date">2026-12-09</span>
+    <span class="ai-pick-title-mini">Hermes Agent v1.0.0 — The Olympus Release</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261208/">
     <span class="ai-pick-date">2026-12-08</span>
     <span class="ai-pick-title-mini">The Case for AI Systems Engineering</span>
