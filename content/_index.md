@@ -179,6 +179,12 @@ GitHub Trending 상위권에 로컬 추론 엔진 세 개가 동시에 올랐습
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261217/">
+    <span class="ai-pick-date">2026-12-17</span>
+    <span class="ai-pick-title-mini">A new kind of cyberattack is targeting coding agents</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261216/">
     <span class="ai-pick-date">2026-12-16</span>
     <span class="ai-pick-title-mini">[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime …</span>
