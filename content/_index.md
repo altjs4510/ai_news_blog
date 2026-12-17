@@ -179,6 +179,12 @@ GitHub Trending 상위권에 로컬 추론 엔진 세 개가 동시에 올랐습
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261218/">
+    <span class="ai-pick-date">2026-12-18</span>
+    <span class="ai-pick-title-mini">The State of Agent Engineering — Harrison Chase &amp; Julia …</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261217/">
     <span class="ai-pick-date">2026-12-17</span>
     <span class="ai-pick-title-mini">A new kind of cyberattack is targeting coding agents</span>
