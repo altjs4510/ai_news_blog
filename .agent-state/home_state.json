@@ -13,6 +13,17 @@
   },
   "daily_picks": [
     {
+      "date_str": "20261222",
+      "display_date": "2026-12-22",
+      "title": "Why the Anthropic Ralph plugin sucks (use a bash loop instead)",
+      "url": "https://www.aihero.dev/why-the-anthropic-ralph-plugin-sucks",
+      "summary": "Matt Pocock의 지적은 이렇습니다. Anthropic의 Ralph 플러그인은 반복 작업을 한 세션 안에서 이어 가기 때문에 컨텍스트 윈도우가 계속 차고, 그만큼 성능이 떨어집니다. 대신 바깥의 bash 루프가 반복마다 Claude를 새 컨텍스트로 다시 띄우면 모델이 'smart zone'에 머문다는 것입니다. Reddit 요약도 이 글을 하네스 경쟁에 대한 대표 반론으로 꼽았습니다. 최근 14일 픽은 하네스 제품, 메모리, 감독 레이어를 다뤘습니다. 이 글은 '루프를 어디에 두고 언제 컨텍스트를 비우느냐'라는 새로운 질문을 다루며, agent loop의 세션 경계와 Claude Code plugin/hook 설계를 정면으로 건드립니다.",
+      "knowledge_url": "/knowledge/20261222/",
+      "categories": [
+        "코딩 에이전트"
+      ]
+    },
+    {
       "date_str": "20261218",
       "display_date": "2026-12-18",
       "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
@@ -231,21 +242,10 @@
       "categories": [
         "코딩 에이전트"
       ]
-    },
-    {
-      "date_str": "20261124",
-      "display_date": "2026-11-24",
-      "title": "A more tailored Google Search that’s uniquely yours (Personal Intelligence)",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "summary": "Google이 이번 윈도우(11/23)에 공식 블로그로 발표했습니다. 발표 이미지에 따르면 Gmail·Drive·Photos·Calendar·Wallet 같은 개인 앱 데이터를 Search의 'Personal Intelligence'에 연결해 답을 개인화합니다. 최근 14일 픽은 스킬·샌드박스·오케스트레이션 위주였고, 이 발표는 '사용자 소유 데이터를 연결해 답하는 검색'이라는 새로운 결입니다. 어느 데이터 소스를 연결하고 어떤 권한 범위 안에서 꺼내 쓸지의 문제라서 MCP host server의 tool 실행 경계와 RAG·KG 검색을 정면으로 건드립니다.",
-      "knowledge_url": "/knowledge/20261124/",
-      "categories": [
-        "응용 사례"
-      ]
     }
   ],
   "x_trends": {
-    "date_str": "20261221",
+    "date_str": "20261222",
     "items": []
   }
 }
