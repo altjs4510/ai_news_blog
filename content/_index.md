@@ -26,6 +26,12 @@ toc: false
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261223/">
+    <span class="ai-pick-date">2026-12-23</span>
+    <span class="ai-pick-title-mini">Claude 5.6 Sonnet and Opus, provided Anthropic will let them…</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261222/">
     <span class="ai-pick-date">2026-12-22</span>
     <span class="ai-pick-title-mini">Why the Anthropic Ralph plugin sucks (use a bash loop instea…</span>
