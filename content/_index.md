@@ -26,6 +26,12 @@ toc: false
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261225/">
+    <span class="ai-pick-date">2026-12-25</span>
+    <span class="ai-pick-title-mini">[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Th…</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261224/">
     <span class="ai-pick-date">2026-12-24</span>
     <span class="ai-pick-title-mini">NVIDIA/NOCA — NVIDIA Open Computer Agent</span>
