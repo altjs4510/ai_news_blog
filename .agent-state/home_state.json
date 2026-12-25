@@ -13,6 +13,17 @@
   },
   "daily_picks": [
     {
+      "date_str": "20261226",
+      "display_date": "2026-12-26",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "summary": "Latent Space가 12/24에 공개한 Greptile CEO 인터뷰로, 봇이 틀릴 수 있는 경우를 잘 아는 개발사보다 고객이 먼저 봇에게 PR 병합 권한을 줬다는 이야기를 다룹니다. Reddit 요약도 이번 주 첫 번째 흐름으로 꼽았으며, HITL 승인을 언제 어떤 조건에서 걷어낼지, 즉 agent autonomy 단계를 어떻게 올릴지를 정면으로 건드립니다.",
+      "knowledge_url": "/knowledge/20261226/",
+      "categories": [
+        "코딩 에이전트"
+      ]
+    },
+    {
       "date_str": "20261225",
       "display_date": "2026-12-25",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -231,21 +242,10 @@
       "categories": [
         "모델 & 연구"
       ]
-    },
-    {
-      "date_str": "20261128",
-      "display_date": "2026-11-28",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-      "summary": "Latent Space가 이번 윈도우(11/26)에 공개한 인터뷰입니다. Clay의 AI 총괄은 1,500달러면 세상의 모든 기업을 리드 검증할 수 있다고 말하고, 고객이 모델 선택기를 싫어한다고 짚습니다. 그리고 모든 에이전트가 쓸 GTM 인프라를 만드는 방향을 설명합니다. 최근 14일 픽은 스킬·샌드박스·승인·메모리 위주였고, 이 글은 'GTM 영역의 에이전트 인프라와 사용자에게서 모델 선택을 숨기는 설계'라는 새로운 결입니다. 그래서 멀티에이전트 오케스트레이션과 멀티브랜드 yaml 주입 구조를 정면으로 건드립니다.",
-      "knowledge_url": "/knowledge/20261128/",
-      "categories": [
-        "응용 사례"
-      ]
     }
   ],
   "x_trends": {
-    "date_str": "20261225",
+    "date_str": "20261226",
     "items": []
   }
 }
