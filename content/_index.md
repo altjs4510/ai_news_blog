@@ -26,6 +26,12 @@ toc: false
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261227/">
+    <span class="ai-pick-date">2026-12-27</span>
+    <span class="ai-pick-title-mini">kalil0321/reverse-api-engineer — 웹사이트를 타입이 지정된 API 클라이언트로</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261226/">
     <span class="ai-pick-date">2026-12-26</span>
     <span class="ai-pick-title-mini">The Death of Human Code Review? — Greptile CEO Daksh Gupta</span>
