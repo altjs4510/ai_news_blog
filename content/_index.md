@@ -184,6 +184,17 @@ OpenAI가 발표한 고객 사례라는 점은 감안해야 합니다. 그래도
 
 <aside class="ai-home-aside">
   <section class="ai-week-block">
+    <p class="ai-eyebrow">THIS WEEK</p>
+    <ul class="ai-pick-mini-list">
+      <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20261229/">
+    <span class="ai-pick-date">2026-12-29</span>
+    <span class="ai-pick-title-mini">lusor-ai/lusor — 에이전트에게 클라우드의 실물 iPhone·Android를</span>
+  </a>
+</li>
+    </ul>
+  </section>
+  <section class="ai-week-block">
     <p class="ai-eyebrow">LAST WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
