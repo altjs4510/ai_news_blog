@@ -187,6 +187,12 @@ OpenAI가 발표한 고객 사례라는 점은 감안해야 합니다. 그래도
     <p class="ai-eyebrow">THIS WEEK</p>
     <ul class="ai-pick-mini-list">
       <li class="ai-pick-item">
+  <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20270102/">
+    <span class="ai-pick-date">2027-01-02</span>
+    <span class="ai-pick-title-mini">[AINews] Grok 5 beats Neon, puts SpaceXSI back on the fronti…</span>
+  </a>
+</li>
+      <li class="ai-pick-item">
   <a href="https://altjs4510.github.io/ai_news_blog/knowledge/20270101/">
     <span class="ai-pick-date">2027-01-01</span>
     <span class="ai-pick-title-mini">Cooked Data, Clean Report: Language Models Vouch for Fabrica…</span>
